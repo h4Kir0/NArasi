@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/db9d11a7-024e-4a1c-901a-bd913761e72b
 - Pygame-ce
 
 #### Step 1: Download or Clone
-- [This repository](...)
+- [This repository](https://github.com/h4Kir0/NArasi.git)
 
 #### Step 2: Install dependencies
 - `pip install -r requirments.txt`
