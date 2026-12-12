@@ -2,7 +2,7 @@
 ## CISC-121 Queen's University
 
 ### Demonstration of NArasi
-https://github.com/user-attachments/assets/98e8d33b-8fad-43a0-89bc-6e4b660ffc82
+https://github.com/user-attachments/assets/d61496d0-e6fe-4421-a405-7409b31330f4
 
 ### Description
 In NArasi, you play as Arivuththedan who is in a conversation with NArasi who explains and demonstrates the N-Queens algorithm. After the explanation,  NArasi challenges you to find the other solution to the 4-Queens problem.
@@ -45,7 +45,7 @@ The list of moves have `+` and `-` to indicate adding and removing a queen, whic
 - Pygame-ce
 
 #### Step 1: Download or Clone
-- [This repository](...)
+- [This repository](https://github.com/h4Kir0/NArasi.git)
 
 #### Step 2: Install dependencies
 - `pip install -r requirments.txt`
