@@ -2,7 +2,7 @@
 ## CISC-121 Queen's University
 
 ### Demonstration of NArasi
-https://github.com/user-attachments/assets/98e8d33b-8fad-43a0-89bc-6e4b660ffc82
+https://github.com/user-attachments/assets/db9d11a7-024e-4a1c-901a-bd913761e72b
 
 ### Screenshots of different parts of the game
 #### Figure 1 & Figure 2: Part One (Greeting)
