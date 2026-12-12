@@ -72,7 +72,7 @@ In the future:
 - Find a faster algorithm that is also followable by humans.
 
 ### Wins
-I, particularly, found joy in the adaptability of the game; some minor changes to the dialogues and changing the `N` would make NArasi explain a different problem rather than 4-Queens, and the chess board and pieces scale accordingly without ever needing to scale them manually.
+I, particularly, found joy in the adaptability of the game; some minor changes to the dialogues and changing the `N` would make NArasi explain a different problem rather than 4-Queens, and the chessboard and pieces scale accordingly without ever needing to scale them manually.
 
 Furthermore, I found joy in using mathematics to attain said adaptability.
 
